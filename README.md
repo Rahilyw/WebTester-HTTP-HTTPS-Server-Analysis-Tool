@@ -129,5 +129,5 @@ Built as part of **CSc 361: Computer Communications and Networks** at the Univer
 
 ##⚠️ Academic Integrity Notice
 
-This repository is maintained for portfolio and educational purposes only. If you are currently enrolled in CSc 361 at the University of Victoria or a similar Networks course, please note that using this code in your own assignments may constitute a violation of Academic Integrity policies.
+- This repository is maintained for portfolio and educational purposes only. If you are currently enrolled in CSc 361 at the University of Victoria or a similar Networks course, please note that using this code in your own assignments may constitute a violation of Academic Integrity policies.
 ---
